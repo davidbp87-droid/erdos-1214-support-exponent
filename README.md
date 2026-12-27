@@ -44,3 +44,15 @@ number: no record with D(N)/d(x,y) values located (Palomar Lean
 formalisation of the 1997 theorem declared above).
 erdosproblemaday Dec-2026 claims: none located for #1214.
 Negative searches are not a priority proof.
+
+## Reviewer note (2026-12-27)
+The reviewer (VERIFIED, 2026-12-27) pointed out the infinite family
+x=2^(k+2)-3, y=2^(2k+3)-2^(k+3)+1 (k>=1), with d(x,y)>=3, explaining
+six of the 17 pairs above (k=1..6) and showing there are infinitely
+many such pairs. We verified this independently: x-1=4(2^k-1) and
+y-1=2^(k+3)(2^k-1) have the same prime support, and x+1=2(2^(k+1)-1)
+while y+1=2(2^(k+1)-1)^2, also with the same support; hence
+supp(x-1)=supp(y-1) and supp(x^2-1)=supp(x-1)cup supp(x+1) agrees with
+supp(y^2-1), so d(x,y)>=3. This does not affect D(N)=3 for
+17<=N<=100000 above; whether any pair anywhere has d>=4 remains open
+here.
